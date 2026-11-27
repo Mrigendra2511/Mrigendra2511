@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**Mrigendra2511/Mrigendra2511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mrigendra Mohak Saxena👋
 
-Here are some ideas to get you started:
+Computer Science & IT Student | Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building applications using Node.js, Express.js and React.
+- Learning TypeScript and Backend Engineering.
+- Practicing Data Structures & Algorithms in C++.
+- Interested in Software Development and problem solving.
+
+## Tech Stack
+
+`C++` `JavaScript` `TypeScript` `React`
+`Node.js` `Express.js` `MongoDB` `Git`
